@@ -1,0 +1,199 @@
+/* halilbarim.com · Premium tema (halo-brand §5, 15 Aralık 2026)
+   Palet: zemin #0B0B0D, metin #F2ECE3, vurgu #C9A27A. Fontlar: Plus Jakarta Sans, Newsreader (alıntı), JetBrains Mono (künye, tarih, konsol).
+   Kural: başlıklar cümle düzeninde, palet dışı renk yok, sürekli hareket yalnızca Halo şemasındaki akış çizgisinde. */
+
+:root{
+  --zemin:#0B0B0D; --yuzey:#16161A; --yuzey2:#1C1C21;
+  --metin:#F2ECE3; --soluk:rgba(242,236,227,.62);
+  --vurgu:#C9A27A; --cizgi:rgba(242,236,227,.11); --vcizgi:rgba(201,162,122,.5);
+  --f-g:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-a:'Newsreader',Georgia,serif;
+  --f-m:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --en:1180px; --kenar:clamp(1.25rem,5vw,3rem);
+  --yay:cubic-bezier(.2,.8,.2,1);
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--zemin); color:var(--metin);
+  font:400 1.0625rem/1.65 var(--f-g);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+/* zeminde iki yumuşak ışık (sağ üst şampanya, sol alt soğuk) */
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(1100px 800px at 96% -10%,rgba(201,162,122,.11),transparent 68%),
+    radial-gradient(900px 700px at -8% 110%,rgba(110,125,170,.09),transparent 70%);
+}
+[hidden]{display:none!important}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit;text-decoration-line:underline;text-decoration-color:var(--vcizgi);text-decoration-thickness:1px;text-underline-offset:.22em;transition:color .2s}
+a:hover{color:var(--vurgu)}
+:focus-visible{outline:2px solid var(--vurgu);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(201,162,122,.32)}
+
+.sarmal{width:100%;max-width:var(--en);margin-inline:auto;padding-inline:var(--kenar)}
+.atla{position:absolute;left:-999px;top:.75rem;background:var(--metin);color:var(--zemin);padding:.6rem 1rem;border-radius:999px;z-index:30;text-decoration:none;font-weight:600}
+.atla:focus{left:.75rem}
+
+/* ---------- üst çubuk ---------- */
+.ust{position:fixed;inset:0 0 auto;z-index:20;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.ust.kaydi{background:rgba(11,11,13,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--cizgi)}
+.ust .sarmal{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;height:4.5rem}
+.imza{font-weight:700;font-size:1.0625rem;letter-spacing:-.015em;text-decoration:none}
+.menu{display:flex;align-items:center;gap:clamp(1rem,2.2vw,2rem)}
+.menu a{font-size:.9375rem;font-weight:500;color:var(--soluk);text-decoration:none}
+.menu a:hover,.menu a[aria-current="true"]{color:var(--metin)}
+.menu .dil{font:500 .8125rem/1 var(--f-m);letter-spacing:.08em;color:var(--vurgu);border:1px solid var(--vcizgi);background:rgba(201,162,122,.06);padding:.55rem .8rem;border-radius:999px}
+.menu .dil:hover{color:var(--metin)}
+
+/* ---------- düğmeler ---------- */
+.dugme{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:600 1rem/1 var(--f-g);padding:1rem 1.5rem;border-radius:999px;text-decoration:none;border:1px solid var(--cizgi);color:var(--metin);background:transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.dugme:hover{border-color:var(--vcizgi);color:var(--metin)}
+.dugme.ana{background:var(--metin);color:var(--zemin);border-color:var(--metin)}
+.dugme.ana:hover{background:var(--vurgu);border-color:var(--vurgu);color:var(--zemin)}
+
+/* ---------- açılış ---------- */
+.acilis{padding:clamp(8rem,16vh,11rem) 0 clamp(4rem,9vw,7rem)}
+.acilis .sarmal{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.rozet{display:inline-flex;align-items:center;gap:.65rem;font-weight:500;font-size:.9375rem;line-height:1.2;color:var(--vurgu);border:1px solid var(--vcizgi);background:rgba(201,162,122,.06);padding:.6rem 1.05rem;border-radius:999px;margin-bottom:2rem}
+.rozet i{width:.5rem;height:.5rem;border-radius:50%;background:var(--vurgu);box-shadow:0 0 0 4px rgba(201,162,122,.16)}
+h1{font-weight:700;font-size:clamp(2.75rem,6.2vw,5rem);line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+.acilis .giris{font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.4;font-weight:500;margin-top:1.75rem;max-width:34ch;text-wrap:pretty}
+.acilis .ek{color:var(--soluk);margin-top:1.1rem;max-width:56ch;text-wrap:pretty}
+.eylemler{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1rem;margin-top:2.4rem}
+.eylemler .yazi-link{margin-left:.5rem;font-weight:500}
+
+/* konsol: çizilmiş Halo oturumu */
+.konsol{border-radius:22px;background:#0A0B0E;border:1px solid var(--cizgi);box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}
+.k-bar{display:flex;align-items:center;gap:.5rem;padding:.9rem 1.1rem;border-bottom:1px solid var(--cizgi);background:var(--yuzey)}
+.k-bar i{width:.6rem;height:.6rem;border-radius:50%;background:rgba(242,236,227,.22)}
+.k-bar span{margin-left:.6rem;font:500 .75rem/1 var(--f-m);letter-spacing:.1em;color:var(--soluk)}
+.k-govde{padding:1.4rem 1.4rem 1.5rem;font:400 .875rem/1.65 var(--f-m);display:grid;gap:1.05rem}
+.k-satir{display:grid;grid-template-columns:2.9rem 1fr;gap:.6rem}
+.k-kim{color:var(--soluk)}
+.k-halo .k-kim{color:var(--vurgu)}
+.k-sen .k-metin{min-height:1.65em}
+.k-sen .k-metin.yaziyor::after{content:"";display:inline-block;width:.5em;height:1.05em;margin-left:2px;vertical-align:-.15em;background:var(--vurgu)}
+.k-onay{border:1px solid var(--vcizgi);background:rgba(201,162,122,.06);border-radius:14px;padding:1rem 1.1rem;display:grid;gap:.9rem}
+.k-onay div{display:flex;flex-wrap:wrap;gap:.6rem}
+.k-onay .dugme{font-size:.875rem;padding:.7rem 1.1rem}
+.k-sonuc{color:var(--soluk)}
+.k-not{margin-top:.9rem;font-size:.8125rem;line-height:1.5;color:var(--soluk)}
+/* JS varken adımlar sırayla görünür; JS yoksa hepsi açık durur */
+.js .konsol .adim{opacity:0;transform:translateY(10px)}
+.js .konsol .adim.gorunur{opacity:1;transform:none;transition:opacity .5s var(--yay),transform .5s var(--yay)}
+
+/* ---------- bölümler ---------- */
+.bolum{padding:clamp(4.5rem,9vw,7.5rem) 0;border-top:1px solid var(--cizgi)}
+.bolum > .sarmal{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.bolum-bas{position:sticky;top:6.5rem}
+h2{font-weight:700;font-size:clamp(2rem,3.6vw,2.9rem);line-height:1.12;letter-spacing:-.015em}
+.bolum-bas p{color:var(--soluk);margin-top:1rem;max-width:26ch;font-size:1rem}
+h3{font-weight:700;font-size:1.3rem;line-height:1.25;letter-spacing:-.01em}
+.govde > * + *{margin-top:1.25rem}
+.govde p{max-width:62ch;text-wrap:pretty}
+.buyuk{font-size:clamp(1.25rem,2.1vw,1.55rem);line-height:1.45;font-weight:500}
+.soluk{color:var(--soluk)}
+
+/* hakkımda */
+.portre{margin-top:2rem;max-width:20rem}
+.portre img{border-radius:24px;border:1px solid var(--cizgi);aspect-ratio:4/5;object-fit:cover;width:100%}
+.portre figcaption{margin-top:.75rem;border-radius:18px;border:1px solid var(--cizgi);background:linear-gradient(180deg,var(--yuzey2),var(--yuzey));padding:1rem 1.15rem}
+.portre figcaption b{display:block;font-weight:700;font-size:1.15rem;line-height:1.2;letter-spacing:-.01em}
+.portre figcaption b span{display:block;color:var(--vurgu)}
+.portre figcaption small{display:block;margin-top:.6rem;font:500 .75rem/1.3 var(--f-m);letter-spacing:.1em;color:var(--soluk)}
+.alinti{font:italic 500 clamp(1.5rem,2.8vw,2.1rem)/1.3 var(--f-a);padding-left:1.4rem;border-left:3px solid var(--vcizgi);margin-block:2.5rem!important;max-width:24ch}
+.odak{margin-top:2.75rem!important;border-top:1px solid var(--cizgi)}
+.odak li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:.4rem 2rem;padding:1.2rem 0;border-bottom:1px solid var(--cizgi)}
+.odak b{font-weight:600}
+.odak span{color:var(--soluk)}
+
+/* Halo kartı */
+.kart{container-type:inline-size;background:linear-gradient(180deg,var(--yuzey2),var(--yuzey));border:1px solid var(--vcizgi);border-radius:24px;padding:clamp(1.5rem,3.5vw,2.75rem);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.kart > p{margin-top:.9rem;max-width:58ch}
+.sema{display:grid;grid-template-columns:auto minmax(2.5rem,1fr) auto minmax(2.5rem,1fr) auto;align-items:center;margin:2.5rem 0 2.25rem}
+.sema ul{display:grid;gap:.6rem}
+.sema li{font-weight:600;font-size:.875rem;line-height:1.2;padding:.7rem .9rem;border-radius:14px;border:1px solid var(--cizgi);background:var(--yuzey);white-space:nowrap}
+.sema .hat{height:2px;margin:0 .6rem;border-radius:2px;opacity:.75;background:repeating-linear-gradient(90deg,var(--vurgu) 0 8px,transparent 8px 16px);background-size:16px 2px;animation:ak 1.4s linear infinite}
+@keyframes ak{to{background-position:16px 0}}
+.cekirdek{text-align:center}
+.cember{width:clamp(8.5rem,14vw,9.5rem);aspect-ratio:1;border-radius:50%;overflow:hidden;margin-inline:auto;background:#000;border:1px solid var(--vcizgi);box-shadow:0 0 0 10px var(--yuzey),0 0 0 11px rgba(201,162,122,.28),0 0 80px rgba(201,162,122,.14)}
+.cember img{width:100%;height:100%;object-fit:cover}
+.cekirdek b{display:block;margin-top:1.5rem;font-weight:700;font-size:1.15rem;line-height:1.1}
+.cekirdek small{display:block;margin-top:.35rem;font-size:.8125rem;color:var(--vurgu)}
+.madde li{position:relative;padding-left:1.4rem;max-width:60ch}
+.madde li + li{margin-top:.55rem}
+.madde li::before{content:"";position:absolute;left:0;top:.72em;width:.6rem;height:2px;background:var(--vurgu)}
+
+/* satır listeleri (projeler, videolar) */
+.satirlar{margin-top:2.5rem!important;border-top:1px solid var(--cizgi)}
+.satirlar > li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:.4rem 2rem;padding:1.5rem 0;border-bottom:1px solid var(--cizgi)}
+.satirlar h3{font-size:1.15rem}
+.satirlar h3 small{display:block;margin-top:.4rem;font:500 .75rem/1.3 var(--f-m);letter-spacing:.08em;color:var(--soluk)}
+.satirlar p{color:var(--soluk)}
+
+/* deneyim */
+.isler > li{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:.5rem 2rem;padding:2rem 0;border-bottom:1px solid var(--cizgi)}
+.isler > li:first-child{padding-top:.25rem}
+.isler time,.tanim dt{font:500 .8125rem/1.7 var(--f-m);letter-spacing:.04em;color:var(--soluk);padding-top:.2rem}
+.isler .rol{color:var(--vurgu);font-weight:500;margin-top:.25rem}
+.isler .yer{color:var(--soluk);font-size:.9375rem}
+.isler .madde{margin-top:1rem}
+.tanim{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:1.1rem 2rem;margin-top:2rem!important}
+.tanim dd{max-width:60ch}
+
+/* videolar */
+.one-cikan{display:block;margin-top:2rem!important;text-decoration:none}
+.one-cikan img{border-radius:20px;border:1px solid var(--cizgi);width:100%;aspect-ratio:16/9;object-fit:cover;transition:border-color .2s}
+.one-cikan:hover img{border-color:var(--vcizgi)}
+.one-cikan b{display:block;margin-top:1rem;font-weight:700;font-size:1.3rem;line-height:1.25;letter-spacing:-.01em}
+.one-cikan span{display:block;margin-top:.35rem;color:var(--soluk);font-size:.9375rem}
+
+/* iletişim */
+.posta{display:inline-block;font-weight:700;font-size:clamp(1.45rem,4.4vw,3rem);line-height:1.15;letter-spacing:-.015em;text-decoration-thickness:2px;text-underline-offset:.18em;margin-top:2rem!important;overflow-wrap:anywhere}
+.baglar{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem;margin-top:2.5rem!important}
+.baglar a{font-weight:500}
+
+.alt{border-top:1px solid var(--cizgi);padding:2rem 0 2.75rem}
+.alt .sarmal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem;font:500 .75rem/1.6 var(--f-m);letter-spacing:.08em;color:var(--soluk)}
+.alt b{color:var(--vurgu);font-weight:500}
+
+/* ---------- dar ekran ---------- */
+@media (max-width:920px){
+  .acilis .sarmal,.bolum > .sarmal{grid-template-columns:minmax(0,1fr)}
+  .bolum-bas{position:static}
+  .bolum-bas p{max-width:none}
+  .portre{max-width:17rem}
+  .acilis .giris{max-width:none}
+}
+@media (max-width:760px){
+  .menu a:not(.dil):not(.yaz){display:none}
+  .satirlar > li,.odak li,.isler > li,.tanim{grid-template-columns:minmax(0,1fr)}
+  .tanim{gap:.2rem}
+  .tanim dd + dt{margin-top:1.1rem}
+  .eylemler .yazi-link{margin-left:0;flex-basis:100%}
+}
+@keyframes ak-dik{to{background-position:0 16px}}
+/* kart daralınca Halo şeması dikey akar */
+@container (max-width:570px){
+  .sema{grid-template-columns:minmax(0,1fr);justify-items:center}
+  .sema ul{grid-template-columns:repeat(2,auto);justify-content:center}
+  .sema .hat{width:2px;height:2.25rem;margin:.9rem 0;background:repeating-linear-gradient(180deg,var(--vurgu) 0 8px,transparent 8px 16px);background-size:2px 16px;animation-name:ak-dik}
+  .sema .cekirdek{padding-top:.75rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .konsol .adim{opacity:1;transform:none}
+}
+@media print{
+  .ust,.konsol,.k-not,.eylemler{display:none}
+  body{background:#fff;color:#111}
+}

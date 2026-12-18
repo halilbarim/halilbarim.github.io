@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://halilbarim.github.io/</loc>
+    <loc>https://halilbarim.com/</loc>
     <lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://halilbarim.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://halilbarim.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://halilbarim.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://halilbarim.com/en/"/>
   </url>
   <url>
-    <loc>https://halilbarim.github.io/en/</loc>
+    <loc>https://halilbarim.com/en/</loc>
     <lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://halilbarim.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://halilbarim.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://halilbarim.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://halilbarim.com/en/"/>
   </url>
   <url>
-    <loc>https://halilbarim.github.io/links/</loc>
+    <loc>https://halilbarim.com/links/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>

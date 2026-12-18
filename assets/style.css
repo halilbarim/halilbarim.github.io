@@ -197,3 +197,19 @@ h3{font-weight:700;font-size:1.3rem;line-height:1.25;letter-spacing:-.01em}
   .ust,.konsol,.k-not,.eylemler{display:none}
   body{background:#fff;color:#111}
 }
+
+/* ---------- /links/ : tüm hesaplar alt alta (QR ile telefonda açılır) ---------- */
+.linkler{max-width:27rem;margin-inline:auto;padding:clamp(2.5rem,9vh,5rem) var(--kenar) 3rem;text-align:center}
+.l-foto{width:6.5rem;height:6.5rem;border-radius:50%;object-fit:cover;margin-inline:auto;border:1px solid var(--vcizgi);box-shadow:0 0 0 7px var(--zemin),0 0 0 8px rgba(201,162,122,.28),0 0 70px rgba(201,162,122,.14)}
+.linkler h1{font-size:1.75rem;line-height:1.15;margin-top:1.75rem}
+.l-giris{color:var(--soluk);margin-top:.5rem;text-wrap:balance}
+.l-liste{display:grid;gap:.7rem;margin-top:2rem}
+.l-liste a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.75rem;padding:.9rem 1.25rem;border-radius:18px;border:1px solid var(--cizgi);background:linear-gradient(180deg,var(--yuzey2),var(--yuzey));text-decoration:none;text-align:left;transition:border-color .2s,color .2s}
+.l-liste a:hover{border-color:var(--vcizgi);color:var(--metin)}
+.l-liste b{font-weight:600;font-size:1.0625rem}
+.l-liste span{font:500 .75rem/1.3 var(--f-m);letter-spacing:.04em;color:var(--soluk);text-align:right;overflow-wrap:anywhere}
+.l-liste a.one{border-color:var(--vcizgi)}
+.l-liste a.one span{color:var(--vurgu)}
+.l-ek{margin-top:1.4rem;padding-top:1.4rem;border-top:1px solid var(--cizgi)}
+.l-kunye{margin-top:2.5rem;font:500 .75rem/1.6 var(--f-m);letter-spacing:.08em;color:var(--soluk)}
+.l-kunye b{color:var(--vurgu);font-weight:500}

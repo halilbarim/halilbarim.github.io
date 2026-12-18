@@ -3,27 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Halil Barım · AI agents and agent infrastructure</title>
-<meta name="description" content="Halil Barım, AI engineer. He builds AI agents that remember, know their limits and ask for approval before critical actions. Based in Denizli, Türkiye, open to remote roles.">
+<title>Halil Barım · AI engineer: AI agents, MCP and Claude Code</title>
+<meta name="description" content="Halil Barım, AI engineer. Builds AI agents with memory, tool access over MCP and human approval, using Claude Code. Based in Türkiye, open to remote roles.">
 <link rel="canonical" href="https://halilbarim.com/en/">
 <link rel="alternate" hreflang="tr" href="https://halilbarim.com/">
 <link rel="alternate" hreflang="en" href="https://halilbarim.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://halilbarim.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Halil Barım · I build AI agents">
-<meta property="og:description" content="Agents that remember, know their limits and ask before anything critical. AI engineer, open to remote.">
+<meta property="og:description" content="Agents that remember, know their limits and ask before anything critical. AI engineer: agent infrastructure, MCP, Claude Code.">
 <meta property="og:url" content="https://halilbarim.com/en/">
-<meta property="og:image" content="https://halilbarim.com/assets/img/og.jpg">
+<meta property="og:site_name" content="Halil Barım">
+<meta property="og:image" content="https://halilbarim.com/assets/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Halil Barım · I build AI agents">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@halilbarimdev">
+<meta name="twitter:creator" content="@halilbarimdev">
+<meta name="author" content="Halil Barım">
 <meta name="theme-color" content="#0B0B0D">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../assets/style.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Halil Barım","url":"https://halilbarim.com/en/","jobTitle":"AI Engineer","description":"Software engineer building AI agents and agent infrastructure.","address":{"@type":"PostalAddress","addressLocality":"Denizli","addressCountry":"TR"},"knowsAbout":["AI agents","Model Context Protocol","Claude Code","Context engineering","TypeScript"],"sameAs":["https://www.linkedin.com/in/halilbarim","https://github.com/halilbarim","https://www.youtube.com/@halilbarimdev","https://x.com/halilbarimdev","https://www.instagram.com/halilbarimdev","https://medium.com/@halilbarim"]}
+{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://halilbarim.com/#halil","name":"Halil Barım","url":"https://halilbarim.com/","image":"https://halilbarim.com/assets/img/halil.jpg","jobTitle":"AI Engineer","description":"Software engineer building AI agents and agent infrastructure.","address":{"@type":"PostalAddress","addressLocality":"Denizli","addressCountry":"TR"},"knowsAbout":["AI agents","Yapay zeka ajanları","Agent infrastructure","Model Context Protocol (MCP)","Claude Code","Context engineering","TypeScript"],"sameAs":["https://www.linkedin.com/in/halilbarim","https://github.com/halilbarim","https://www.youtube.com/@halilbarimdev","https://x.com/halilbarimdev","https://www.instagram.com/halilbarimdev","https://www.threads.com/@halilbarimdev","https://medium.com/@halilbarim"]},{"@type":"WebSite","@id":"https://halilbarim.com/#site","name":"Halil Barım","url":"https://halilbarim.com/","inLanguage":["tr","en"],"publisher":{"@id":"https://halilbarim.com/#halil"}},{"@type":"ProfilePage","url":"https://halilbarim.com/en/","inLanguage":"en","mainEntity":{"@id":"https://halilbarim.com/#halil"},"isPartOf":{"@id":"https://halilbarim.com/#site"}}]}
 </script>
 </head>
 <body>
@@ -55,8 +64,8 @@
       <p class="ek">I'm Halil. I've been building software for 6.5 years, and I've spent the last two making agents work in real products, not just in demos.</p>
       <div class="eylemler">
         <a class="dugme ana" href="mailto:halilbarim@gmail.com?subject=Hello%20Halil">Email me</a>
-        <a class="dugme" href="../assets/halil-barim-cv.pdf">Download CV (PDF)</a>
-        <a class="yazi-link" href="https://www.youtube.com/@halilbarimdev">YouTube channel</a>
+        <a class="dugme" href="../assets/halil-barim-cv.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+        <a class="yazi-link" href="https://www.youtube.com/@halilbarimdev" target="_blank" rel="noopener">YouTube channel</a>
       </div>
     </div>
 
@@ -156,11 +165,11 @@
           <p>Orchestration that runs coding agents in parallel. It reads Jira tickets and assigns each one to its own agent to write the code.</p>
         </li>
         <li>
-          <h3><a href="https://github.com/halilbarim/vibe-stack">vibe-stack</a> <small>open source · 48 stars</small></h3>
+          <h3><a href="https://github.com/halilbarim/vibe-stack" target="_blank" rel="noopener">vibe-stack</a> <small>open source · 48 stars</small></h3>
           <p>One-command Docker setup for AI-assisted coding with Claude Code.</p>
         </li>
         <li>
-          <h3><a href="https://github.com/halilbarim/hbm-skills">hbm-skills</a> <small>open source</small></h3>
+          <h3><a href="https://github.com/halilbarim/hbm-skills" target="_blank" rel="noopener">hbm-skills</a> <small>open source</small></h3>
           <p>Skills for AI coding agents, including a memory-bank skill that carries project knowledge across sessions.</p>
         </li>
         <li>
@@ -242,13 +251,13 @@
   <div class="sarmal">
     <div class="bolum-bas">
       <h2>Videos</h2>
-      <p><a href="https://www.youtube.com/@halilbarimdev">@halilbarimdev</a> on YouTube. Since 2023, in Turkish.</p>
+      <p><a href="https://www.youtube.com/@halilbarimdev" target="_blank" rel="noopener">@halilbarimdev</a> on YouTube. Since 2023, in Turkish.</p>
     </div>
     <div class="govde">
       <p class="buyuk">I walk through everything I build on the channel, step by step: AI agents, Claude Code, MCP, the second brain.</p>
       <p class="soluk">780+ subscribers. My video on AI agent skills has passed 7,000 views and still brings in viewers from search.</p>
 
-      <a class="one-cikan" href="https://youtu.be/TTuXwknbpJI">
+      <a class="one-cikan" href="https://youtu.be/TTuXwknbpJI" target="_blank" rel="noopener">
         <img src="../assets/img/ikinci-beyin-kapak.jpg" width="1280" height="720" alt="Video cover: Halil on the left, his AI twin drawn in light on the right, with the Turkish title “Yapay zekâ ikizim” (my AI twin)" loading="lazy">
         <b lang="tr">İkinci Beynimizi Birlikte Kuruyoruz: Yapay Zekâ İkizi #0</b>
         <span>New series: building a second brain together. Every episode ends with something that works.</span>
@@ -256,11 +265,11 @@
 
       <ul class="satirlar">
         <li>
-          <h3><a href="https://youtu.be/Lo_SLODgckU" lang="tr">AI Agent Skills nedir ve nasıl çalışır?</a></h3>
+          <h3><a href="https://youtu.be/Lo_SLODgckU" lang="tr" target="_blank" rel="noopener">AI Agent Skills nedir ve nasıl çalışır?</a></h3>
           <p>What agent skills are and how they work, with a practical example in 20 minutes. The most watched video on the channel.</p>
         </li>
         <li>
-          <h3><a href="https://youtu.be/gHJvguiYSMw" lang="tr">Claude Code'a sıfırdan başlasam ilk kuracağım 5 şey</a></h3>
+          <h3><a href="https://youtu.be/gHJvguiYSMw" lang="tr" target="_blank" rel="noopener">Claude Code'a sıfırdan başlasam ilk kuracağım 5 şey</a></h3>
           <p>The five things I would set up first if I started with Claude Code today.</p>
         </li>
       </ul>
@@ -277,12 +286,12 @@
       <p class="buyuk">If you have an open role or an agent idea, write to me. I work remotely.</p>
       <a class="posta" href="mailto:halilbarim@gmail.com?subject=Hello%20Halil">halilbarim@gmail.com</a>
       <div class="baglar">
-        <a href="https://www.linkedin.com/in/halilbarim">LinkedIn</a>
-        <a href="https://github.com/halilbarim">GitHub</a>
-        <a href="https://www.youtube.com/@halilbarimdev">YouTube</a>
-        <a href="https://x.com/halilbarimdev">X</a>
-        <a href="https://www.instagram.com/halilbarimdev">Instagram</a>
-        <a href="https://medium.com/@halilbarim">Medium</a>
+        <a href="https://www.linkedin.com/in/halilbarim" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/halilbarim" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.youtube.com/@halilbarimdev" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://x.com/halilbarimdev" target="_blank" rel="noopener">X</a>
+        <a href="https://www.instagram.com/halilbarimdev" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://medium.com/@halilbarim" target="_blank" rel="noopener">Medium</a>
       </div>
     </div>
   </div>
